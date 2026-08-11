@@ -1,0 +1,2 @@
+iverilog -o password_clock_sim password_clock.v password_clock_tb.v
+vvp password_clock_sim
